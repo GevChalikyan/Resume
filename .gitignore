@@ -1,0 +1,6 @@
+# LaTeX
+build/
+
+# VS Code
+.history/
+.vscode/
